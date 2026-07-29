@@ -11,3 +11,4 @@
 
 ## Heavy make-up
 * Applied Moisturizer
+* Applied Primer and Foundation
