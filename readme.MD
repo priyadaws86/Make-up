@@ -8,3 +8,6 @@
 * Applied Moisturizer
 * Applied Foundation
 * Applied Compact Powder
+
+## Heavy make-up
+* Applied Moisturizer
