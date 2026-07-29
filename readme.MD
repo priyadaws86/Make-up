@@ -5,3 +5,5 @@
 * Applied Primer
 
 ## light-makeup
+* Applied Moisturizer
+* 
