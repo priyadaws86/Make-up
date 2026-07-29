@@ -9,7 +9,9 @@
 * Applied Foundation
 * Applied Compact Powder
 
+
 ## heavy-makeup
 * Applied Moisturizer
 * Applied Foundation and Powder
+* Applied Primer and Foundation
 
