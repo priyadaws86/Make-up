@@ -7,3 +7,4 @@
 ## light-makeup
 * Applied Moisturizer
 * Applied Foundation
+* Applied Compact Powder
