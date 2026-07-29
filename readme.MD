@@ -2,4 +2,5 @@
 
 ## Simple makeup
 * Applied Moisturizer
+* Applied Primer
 
