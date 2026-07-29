@@ -6,4 +6,4 @@
 
 ## light-makeup
 * Applied Moisturizer
-* 
+* Applied Foundation
